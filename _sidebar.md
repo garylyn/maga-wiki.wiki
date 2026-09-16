@@ -6,6 +6,13 @@
 * [Economic Framework](03-Economic-Monetary-Framework)
 * [Implementation Plan](04-The-Implementation-Plan)
 * [Contract Timeline Tracker](05-Government-Contract-Timeline-Tracker)
+  
+---
+
+### Downloads
+
+* [Download: MAGA Contract (PDF)](files/MAGA-Contract.pdf)
+* [Download: Contract + Grand Jury (PDF)](files/MAGA-Contract-and-Grand-Jury.pdf)
 
 ---
 
